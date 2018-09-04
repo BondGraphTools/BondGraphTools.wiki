@@ -1,6 +1,6 @@
 # Development Roadmap
 
-## BondGraphTools 0.3
+## BondGraphTools 0.3 (Currently in development)
    * Component substitution.
    * Save and Load Functionality.
    * External power ports.
@@ -8,6 +8,7 @@
    * Posix-like model hierarchy.
    * Tutorials on modular model building.
    * Discussion on mathematics of BondGraph composition. 
+   * PyPi listing.
    * How-to guides:
        * Installation.
        * Building and simulating a simple BondGraph.
@@ -20,7 +21,6 @@
    * Tutorials: 
         * Using control and modulation to implement an Op-Amp (ala Metamodelling - P. Gawthrop)
         * Making a new component: Suspended ball  (ala pH - van Der Schaft et al). 
-
 
 ## BondGraphTools 0.5
    * Analysis Tools.
