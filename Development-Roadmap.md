@@ -14,6 +14,7 @@
 ## BondGraphTools 0.4
    * Control/modulation network.
    * Measurement (effort/flow to control variable) functionality.
+   * Proper logging functionality.
    * User-made libraries.
    * Tutorials: 
         * Using control and modulation to implement an Op-Amp (ala Metamodelling - P. Gawthrop)
