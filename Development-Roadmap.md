@@ -1,5 +1,3 @@
-# Development Roadmap
-
 ## BondGraphTools 0.3 (Currently in development)
    * Component substitution.
    * Save and Load Functionality.
