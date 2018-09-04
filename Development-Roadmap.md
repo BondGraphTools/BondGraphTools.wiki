@@ -1,6 +1,7 @@
 # Development Roadmap
 
 ## BondGraphTools 0.3
+   * Component substitution.
    * Save and Load Functionality.
    * External power ports.
    * Modular models.
