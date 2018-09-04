@@ -30,8 +30,8 @@
         * Calculating Transfer functions
 
 ## BondGraphTools v0.6
-   * 'State-Action-Model' framework rebuilt.
-   * Server-side api exposed.
+   * 'State-Action-Model' framework rebuild for API bindings
+   * Web-server API exposed.
 
 ## BondGraphTools v0.7
    * GUI implementation.
