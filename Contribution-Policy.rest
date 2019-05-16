@@ -34,7 +34,7 @@ Make a local clone of your fork then make a new local feature branch with the is
 
 Contributing to the Documentation
 ---------------------------------
-First, read `this<https://www.divio.com/blog/documentation/>`_ or watch the `corresponding talk<https://www.youtube.com/watch?v=t4vKPhjcMZg>`_.
+First, read `this <https://www.divio.com/blog/documentation/>`_ or watch the `corresponding talk <https://www.youtube.com/watch?v=t4vKPhjcMZg>`_.
 Everything except the code documentation is written in reStructuredText and can be found in the folder `docs/`.
 Building the documentation requires a working copy of Sphinx_ and the apidocs extension.
 
