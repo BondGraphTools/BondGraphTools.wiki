@@ -1,3 +1,6 @@
+Overview
+========
+
 BondGraphTools is an open source project and hence encourages community contributions, with our GitHub as our chosen platform.
 
 Contributions can range from:
@@ -15,7 +18,6 @@ A brief word on contribution philosophy
 We borrow liberally from the C4_ policy, and take a optimistic and collaborative approach to dealing with pull requests. If your code is tested and documented, and doesn't break anything, then it goes into the develop branch to be pushed out to PyPI in the next minor/major release. This does mean however, that it is a good idea to create an issue ticket (or refer to an existing ticket) so that other contributors know what you're working on.
 During alpha/beta development there may be some discussion as to where exactly a contribution belongs, and this discussion is to take place on the pull request itself.
 
-
 Getting Started
 ---------------
 You will need to:
@@ -32,7 +34,7 @@ Make a local clone of your fork then make a new local feature branch with the is
 
 Contributing to the Documentation
 ---------------------------------
-First, read `this<https://www.divio.com/blog/documentation/>` or watch the `corresponding talk<https://www.youtube.com/watch?v=t4vKPhjcMZg>`.
+First, read `this<https://www.divio.com/blog/documentation/>`_ or watch the `corresponding talk<https://www.youtube.com/watch?v=t4vKPhjcMZg>`_.
 Everything except the code documentation is written in reStructuredText and can be found in the folder `docs/`.
 Building the documentation requires a working copy of Sphinx_ and the apidocs extension.
 
