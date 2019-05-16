@@ -1,0 +1,85 @@
+BondGraphTools is an open source project and hence encourages community contributions, with our GitHub as our chosen platform.
+
+Contributions can range from:
+ - Fixing existing bugs
+ - Implementing planned features
+ - Writing tutorials and usage guides
+ - Spellchecking and grammar 
+ - Building add-ons
+ - Managing the website
+
+Here we will cover what you need to contribute, what the expectations are for code and documentation, and cover the general workflow.
+
+A brief word on contribution philosophy
+---------------------------------------
+We borrow liberally from the C4_ policy, and take a optimistic and collaborative approach to dealing with pull requests. If your code is tested and documented, and doesn't break anything, then it goes into the develop branch to be pushed out to PyPI in the next minor/major release. This does mean however, that it is a good idea to create an issue ticket (or refer to an existing ticket) so that other contributors know what you're working on.
+During alpha/beta development there may be some discussion as to where exactly a contribution belongs, and this discussion is to take place on the pull request itself.
+
+
+Getting Started
+---------------
+You will need to:
+ - Have a GitHub_ account under your own name, or with an established handle.
+ - Fork the BondGraphTools_ repository.
+ - Familiarise yourself with `Git best practice`_.
+
+Opening an Issue / Branching  
+----------------------------
+It's pretty annoying when you begin writing then find out some days later that someone else has been working on the same thing and fixed it just as you were submitting your changes.
+We use GitHub Issues to mitigate this problem.
+Before you start working, comment on the appropriate issue (create a new one if it doesn't exist), and make it known that you're working on it.
+Make a local clone of your fork then make a new local feature branch with the issue number at the start. (Eg; for issue 112, the corresponding branch would be `112---Adding-documentation`)
+
+Contributing to the Documentation
+---------------------------------
+First, read `this<https://www.divio.com/blog/documentation/>` or watch the `corresponding talk<https://www.youtube.com/watch?v=t4vKPhjcMZg>`.
+Everything except the code documentation is written in reStructuredText and can be found in the folder `docs/`.
+Building the documentation requires a working copy of Sphinx_ and the apidocs extension.
+
+The documentation is split into 3 subfolders:
+ - Tutorials, which answer "where do I start?"
+ - Guides, which answer "how do I do a thing?" 
+ - Discussion, which answer "why is it that way?"
+
+To add a new page, simply create a new `rst` file in the appropriate directory and start editing.
+Once you're done and it looks nice, push the changes to origin submit a pull request with your changes to the BondGraphTools_ repo.  
+
+Also, we use the 'Queen's English' (en-GB): colour has a 'u', realise has an 's'.
+
+Contributing to the Source
+--------------------------
+As a general rule:
+ - No rule is universally applicable.
+ - Except for the rule "never make the code base worse".
+ - Follow the `Google python style guide`_ .
+ - And hence, use Google style docstrings.
+ - Use `pytest` for tests, and write tests first.
+
+Once you've committed your changes on the local feature branch, push them up to your fork, then submit a pull request.
+
+Submitting a pull request (PR)
+------------------------------
+Treat your pull request like a long commit, that is you should write:
+
+A brief statement of the problem this PR solves (1 line) followed by a list of key changes and new additions.
+
+Your target branch should be 'Develop'. Master is only for the last deployment to PyPI.
+The automated testing and analysis should run your PR, and you'll likely need to fix a few issues like formatting and the like before it can be merged.
+Once you've fixed those issues, someone with merge privileges will do a collaborative code review, working _with_ you to make sure everything fits in nicely, then the PR will be merged into develop and the issue closed.
+
+Code Reviewers Responsibility
+-----------------------------
+The code reviewer should:
+ - _Always_ politely and respectfully public communication via the PR conversation thread.
+ - Make sure the CI/CT is working correctly and that appropriate tests have been added.
+ - Make sure docstrings exist, are appropriate and make sense 
+ - Make sure the feature is going into the right place and move it if not.
+ - Take an active and collaborative role in reviewing and err on the side of merging.
+
+
+.. _`Google python style guide`: https://google.github.io/styleguide/pyguide.html
+.. _Sphinx: http://www.sphinx-doc.org/en/stable/
+.. _`Git best practice`: https://sethrobertson.github.io/GitBestPractices/
+.. _GitHub: https://github.com/join
+.. _C4: https://rfc.zeromq.org/spec:42/C4/
+.. _https://github.com/BondGraphTools/BondGraphTools
