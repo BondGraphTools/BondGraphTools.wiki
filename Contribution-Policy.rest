@@ -84,4 +84,4 @@ The code reviewer should:
 .. _`Git best practice`: https://sethrobertson.github.io/GitBestPractices/
 .. _GitHub: https://github.com/join
 .. _C4: https://rfc.zeromq.org/spec:42/C4/
-.. _https://github.com/BondGraphTools/BondGraphTools
+.. _BondGraphTools: https://github.com/BondGraphTools/BondGraphTools
