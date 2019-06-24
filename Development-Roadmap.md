@@ -1,6 +1,5 @@
 # Overview
-
-
+This is a working document detailing what is required functionality for the next few versions.
 
 ## BondGraphTools 0.3 
    * Component substitution.
