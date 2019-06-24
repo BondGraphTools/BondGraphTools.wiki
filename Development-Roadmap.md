@@ -1,4 +1,8 @@
-## BondGraphTools 0.3 (Currently in development)
+# Overview
+
+
+
+## BondGraphTools 0.3 
    * Component substitution.
    * Save and Load Functionality.
    * External power ports.
@@ -11,8 +15,8 @@
        * Installation.
        * Building and simulating a simple BondGraph.
   
-## BondGraphTools 0.4
-   * Control/modulation network.
+## BondGraphTools 0.4 (Currently in development)
+   * Refactoring of symbolic model reduction.
    * Measurement (effort/flow to control variable) functionality.
    * Proper logging functionality.
    * User-made libraries.
@@ -21,23 +25,16 @@
         * Making a new component: Suspended ball  (ala pH - van Der Schaft et al). 
 
 ## BondGraphTools 0.5
-   * Analysis Tools.
-   * Overhauled simulator interface.
-   * Simulation optimisations.
-   * Simulation and analysis tutorials
+   * Control/modulation network.
    * Discussion on algorithmic model simplification.
    * How-to guides: 
         * Calculating Transfer functions
 
 ## BondGraphTools v0.6
-   * 'State-Action-Model' framework rebuild for API bindings
-   * Web-server API exposed.
-
-## BondGraphTools v0.7
-   * GUI implementation.
-
-## BondGraphTools v0.8
-   * Additional Features
+   * Analysis Tools.
+   * Overhauled simulator interface.
+   * Simulation optimisations.
+   * Simulation and analysis tutorials
 
 ## BondGraphTools v0.9
    * Documentation review. 
